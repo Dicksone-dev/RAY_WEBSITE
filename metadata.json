@@ -1,0 +1,6 @@
+{
+  "name": "RAYMOND ADS",
+  "description": "The Biggest Advertising Agency Plug — strategic digital advertising, social media promotion, AI commercial video production, and digital marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

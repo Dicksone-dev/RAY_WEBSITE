@@ -1,0 +1,186 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login — RAYMOND ADS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8011eed97be9152f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#080808',
+        'metallic-gold': '#D4AF37',
+        'champagne-gold': '#F2D98D',
+        'pure-white': '#FFFFFF',
+        'warm-off-white': '#F7F6F2',
+        'gold-dark': '#735C00',
+        'gold-container': '#FFEFCC',
+        'on-gold-container': '#241A00',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#080808',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#E5E2E1',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFCC',
+        'light-on-secondary-container': '#241A00',
+        'light-tertiary': '#313030',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#080808',
+        'light-surface': '#FFFFFF',
+        'light-surface-low': '#F7F6F2',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#E9E8E4',
+        'light-on-surface': '#080808',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#E3E2DF',
+        'dark-primary': '#F2D98D',
+        'dark-on-primary': '#080808',
+        'dark-primary-container': '#1C1B1B',
+        'dark-on-primary-container': '#F7F6F2',
+        'dark-secondary': '#D4AF37',
+        'dark-on-secondary': '#080808',
+        'dark-secondary-container': '#3C2F00',
+        'dark-on-secondary-container': '#FFE088',
+        'dark-tertiary': '#C9C6C5',
+        'dark-on-tertiary': '#1C1B1B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#080808',
+        'dark-on-background': '#F7F6F2',
+        'dark-surface': '#080808',
+        'dark-surface-low': '#121212',
+        'dark-surface-container': '#1C1B1B',
+        'dark-surface-container-high': '#292A28',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#313030',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-deep-black text-pure-white font-body antialiased selection:bg-metallic-gold selection:text-deep-black">
+  <div class="min-h-screen flex flex-col items-center justify-center p-6">
+
+    <div class="w-full max-w-md bg-light-surface text-light-on-surface border border-dark-outline-variant rounded p-8 lg:p-10 flex flex-col gap-8">
+      <div class="flex flex-col items-center text-center gap-3 border-b border-light-outline-variant pb-6">
+        <span class="w-10 h-10 rounded-sm border border-metallic-gold flex items-center justify-center bg-deep-black">
+          <span class="font-headline text-title-lg text-metallic-gold font-bold">R</span>
+        </span>
+        <div>
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">RAYMOND ADS</h1>
+          <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mt-1">Agency Admin Portal</p>
+        </div>
+      </div>
+
+      <form class="flex flex-col gap-5" action="../admin-overview/AdminOverviewDashboard.html">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="text-label-md uppercase tracking-wider text-light-on-surface">Admin Email</span>
+          <input type="email" placeholder="raymondads7@gmail.com" required class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:outline-none">
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="text-label-md uppercase tracking-wider text-light-on-surface">Password</span>
+          <input type="password" placeholder="Enter your password" required class="w-full bg-light-surface border border-light-outline-variant rounded-sm px-4 py-3 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:outline-none">
+        </label>
+
+        <div class="flex items-center justify-between text-body-md">
+          <label class="inline-flex items-center gap-2 text-light-on-surface-variant cursor-pointer">
+            <input type="checkbox" class="rounded-sm border-light-outline-variant text-light-primary focus:ring-metallic-gold">
+            <span>Keep me signed in</span>
+          </label>
+          <a href="#" class="text-light-secondary hover:underline text-label-md">Reset access</a>
+        </div>
+
+        <button type="submit" class="w-full bg-deep-black text-pure-white py-3.5 rounded-sm text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors">
+          Sign In to Dashboard
+        </button>
+      </form>
+
+      <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between text-label-md text-light-on-surface-variant">
+        <span>UI Prototype Only</span>
+        <a href="../home/Homepage.html" class="text-light-on-surface hover:text-light-secondary underline underline-offset-4">Return to Website</a>
+      </div>
+    </div>
+
+  </div>
+
+
+</body></html>

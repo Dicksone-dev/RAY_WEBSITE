@@ -1,0 +1,576 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAYMOND ADS — The Biggest Advertising Agency Plug</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8011eed97be9152f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#080808',
+        'metallic-gold': '#D4AF37',
+        'champagne-gold': '#F2D98D',
+        'pure-white': '#FFFFFF',
+        'warm-off-white': '#F7F6F2',
+        'gold-dark': '#735C00',
+        'gold-container': '#FFEFCC',
+        'on-gold-container': '#241A00',
+        'success': '#1B6E3A',
+        'on-success': '#FFFFFF',
+        'warning': '#8A5A00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#080808',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1C1B1B',
+        'light-on-primary-container': '#E5E2E1',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFCC',
+        'light-on-secondary-container': '#241A00',
+        'light-tertiary': '#313030',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#080808',
+        'light-surface': '#FFFFFF',
+        'light-surface-low': '#F7F6F2',
+        'light-surface-container': '#EFEEEA',
+        'light-surface-container-high': '#E9E8E4',
+        'light-on-surface': '#080808',
+        'light-on-surface-variant': '#444748',
+        'light-outline': '#747878',
+        'light-outline-variant': '#E3E2DF',
+        'dark-primary': '#F2D98D',
+        'dark-on-primary': '#080808',
+        'dark-primary-container': '#1C1B1B',
+        'dark-on-primary-container': '#F7F6F2',
+        'dark-secondary': '#D4AF37',
+        'dark-on-secondary': '#080808',
+        'dark-secondary-container': '#3C2F00',
+        'dark-on-secondary-container': '#FFE088',
+        'dark-tertiary': '#C9C6C5',
+        'dark-on-tertiary': '#1C1B1B',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#080808',
+        'dark-on-background': '#F7F6F2',
+        'dark-surface': '#080808',
+        'dark-surface-low': '#121212',
+        'dark-surface-container': '#1C1B1B',
+        'dark-surface-container-high': '#292A28',
+        'dark-on-surface': '#FFFFFF',
+        'dark-on-surface-variant': '#C4C7C7',
+        'dark-outline': '#8E9192',
+        'dark-outline-variant': '#313030',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased selection:bg-metallic-gold selection:text-deep-black">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Navigation Shell -->
+    <header class="sticky top-0 z-50 bg-deep-black/95 backdrop-blur-md border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between gap-6">
+        <a href="../home/Homepage.html" class="flex items-center gap-3 shrink-0 group">
+          <span class="w-8 h-8 rounded-sm border border-metallic-gold flex items-center justify-center bg-dark-surface-container">
+            <span class="font-headline text-title-md text-metallic-gold font-bold">R</span>
+          </span>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-pure-white tracking-wider">RAYMOND ADS</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-7">
+          <a href="../home/Homepage.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-champagne-gold border-b border-metallic-gold pb-1">Home</a>
+          <a href="../about/AboutUs.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">About</a>
+          <a href="../services/OurServices.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">Services</a>
+          <a href="../packages/AdvertisingPackages.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">Packages</a>
+          <a href="../ai-video/AIVideoProduction.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">AI Video</a>
+          <a href="../marketplace/DigitalMarketplace.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">Marketplace</a>
+          <a href="../contact/ContactUs.html" data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-dark-on-surface-variant hover:text-pure-white transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <!-- COMPONENT: button-gold -->
+          <a href="../contact/ContactUs.html" data-component-id="button-gold" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 bg-metallic-gold text-deep-black px-5 py-2.5 rounded-sm font-body text-label-md uppercase tracking-wider hover:bg-champagne-gold transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md">Get Started</span>
+          </a>
+          <button type="button" aria-label="Open mobile menu" onclick="document.getElementById(&#39;mobile-menu&#39;).classList.toggle(&#39;hidden&#39;)" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-dark-outline-variant text-pure-white hover:border-metallic-gold transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Responsive Mobile Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-deep-black border-t border-dark-outline-variant px-6 py-6">
+        <div class="flex flex-col gap-4">
+          <a href="../home/Homepage.html" class="text-label-lg uppercase tracking-wider text-champagne-gold py-1">Home</a>
+          <a href="../about/AboutUs.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">About</a>
+          <a href="../services/OurServices.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">Services</a>
+          <a href="../packages/AdvertisingPackages.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">Packages</a>
+          <a href="../ai-video/AIVideoProduction.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">AI Video</a>
+          <a href="../marketplace/DigitalMarketplace.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">Marketplace</a>
+          <a href="../contact/ContactUs.html" class="text-label-lg uppercase tracking-wider text-pure-white py-1">Contact</a>
+          <a href="../contact/ContactUs.html" class="mt-2 inline-flex items-center justify-center bg-metallic-gold text-deep-black px-5 py-3 rounded-sm text-label-lg uppercase tracking-wider">Get Started</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="relative bg-deep-black text-pure-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-6 z-10">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-metallic-gold">
+              THE BIGGEST ADVERTISING AGENCY PLUG.
+            </p>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-pure-white text-balance">
+              YOUR BRAND DESERVES TO BE SEEN.
+            </h1>
+            <p data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+              We connect businesses, brands and creators with the audiences that matter through strategic digital advertising, social media promotion and creative video production.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="../contact/ContactUs.html" data-component-id="button-gold-hero" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 bg-metallic-gold text-deep-black px-7 py-3.5 rounded-sm font-body text-label-lg uppercase tracking-wider hover:bg-champagne-gold transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Get Started</span>
+              </a>
+              <a href="../services/OurServices.html" class="inline-flex items-center justify-center gap-2 border border-dark-outline text-pure-white px-7 py-3.5 rounded-sm font-body text-label-lg uppercase tracking-wider hover:border-metallic-gold hover:text-champagne-gold transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Explore Our Services</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded border border-dark-outline-variant overflow-hidden bg-dark-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYFnFQTS_PEbBjElbG0byxZjWubhnsUFguxWaWrtewZY4jPcU3n3dj_eGuc_X89-Tc7y2AcyskivwlJbTVWerJAkRv9jCYcovsdGtvGEnccBw84NwbgwYHX-0GzRnrNH5oCJeKG8uZiVabdXMqA9iP8uzfN3C9p65jXryKDQhATsVDRVq0sIu1GDdekNQlaLVdXJ-AAx14zgL9RYW-6AElQA-1ttEcWlR7Wl5MRzMuVu7KcY5EIcIqSIy705cSsA" alt="RAYMOND ADS luxury creative advertising studio" class="w-full aspect-[4/3] lg:aspect-[4/5] object-cover" data-stitch-original-src="eb1a21174d3d1407===../../images/hero_agency_showcase.jpg">
+              <div class="absolute inset-0 bg-gradient-to-t from-deep-black/80 via-transparent to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 border-t border-metallic-gold/40 pt-3 flex items-center justify-between">
+                <span data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-champagne-gold">RAYMOND ADS STUDIO</span>
+                <span class="material-symbols-outlined text-metallic-gold" aria-hidden="true">arrow_outward</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Introduction to RAYMOND ADS -->
+      <section class="bg-light-surface py-16 lg:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-5">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mb-3">Introduction</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Strategic Visibility Built for Modern Brands
+            </h2>
+          </div>
+          <div class="lg:col-span-7 flex flex-col gap-5">
+            <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant text-pretty">
+              RAYMOND ADS is an international-standard digital advertising agency headquartered in Ibadan, Oyo State, Nigeria. We partner with ambitious businesses, emerging creators, and established brands to build structured promotional presence across messaging networks, social media ecosystems, and AI-assisted commercial video.
+            </p>
+            <div class="pt-2">
+              <a href="../about/AboutUs.html" class="inline-flex items-center gap-2 text-label-lg uppercase tracking-wider text-light-primary hover:text-light-secondary transition-colors">
+                <span data-design-text-token="label-lg">About the Agency</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Advertising Services -->
+      <section class="bg-light-surface-low py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+            <div>
+              <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mb-3">Featured Services</p>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Core Promotional Channels
+              </h2>
+            </div>
+            <a href="../services/OurServices.html" class="inline-flex items-center gap-2 text-label-lg uppercase tracking-wider text-light-primary hover:text-light-secondary">
+              <span data-design-text-token="label-lg">View All Services</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6 h-full hover:border-metallic-gold transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center justify-between gap-3">
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">WhatsApp Advertising</h3>
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">chat</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant text-pretty">
+                  Targeted campaign placements across active WhatsApp channels, status networks, and curated audience groups.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+                <a href="../services/OurServices.html" data-design-text-token="label-lg" class="text-label-lg text-light-on-surface hover:text-light-secondary underline underline-offset-4">Learn More</a>
+                <a href="../contact/ContactUs.html" class="bg-light-primary text-light-on-primary px-4 py-2 rounded-sm text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors">Request Pricing</a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6 h-full hover:border-metallic-gold transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center justify-between gap-3">
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Telegram Advertising</h3>
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">send</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant text-pretty">
+                  Structured sponsorship and promotional broadcasts within high-engagement Telegram communities and channels.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+                <a href="../services/OurServices.html" data-design-text-token="label-lg" class="text-label-lg text-light-on-surface hover:text-light-secondary underline underline-offset-4">Learn More</a>
+                <a href="../contact/ContactUs.html" class="bg-light-primary text-light-on-primary px-4 py-2 rounded-sm text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors">Request Pricing</a>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6 h-full hover:border-metallic-gold transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <header class="flex items-center justify-between gap-3">
+                  <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">TikTok &amp; Instagram Promotion</h3>
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">trending_up</span>
+                </header>
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant text-pretty">
+                  Short-form visual campaigns and social media growth strategies tailored for discovery and audience retention.
+                </p>
+              </div>
+              <footer class="flex items-center justify-between gap-4 pt-4 border-t border-light-outline-variant">
+                <a href="../services/OurServices.html" data-design-text-token="label-lg" class="text-label-lg text-light-on-surface hover:text-light-secondary underline underline-offset-4">Learn More</a>
+                <a href="../contact/ContactUs.html" class="bg-light-primary text-light-on-primary px-4 py-2 rounded-sm text-label-md uppercase tracking-wider hover:bg-light-primary-container transition-colors">Request Pricing</a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Our Advertising Solutions -->
+      <section class="bg-light-surface py-16 lg:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCUE-5A2mGvmKfGVja-0lFJIU0E03bnraJcvz5qm9upzzI_IU6yDlzwhv_-AVESh9Sm2sEqNzV5dotbtMgqX1Rv82NJr6ujfl7_iOEeW_VZqB377ksfocQwk3srez0F3FtOwg_7fdpq6pDya_nz1bWFpUjZfGZEx9anf5F5lxC2gNQNB-ONlYnxGYy77b5ulM0WHyeLD6dg3PvyTyozuhYNIZ_TPsgJ2XRB77BKFVAX7pRcQP5Hh89SqicswozovXh-" alt="RAYMOND ADS multi-platform advertising solutions" class="w-full aspect-[16/10] object-cover rounded border border-light-outline-variant" data-stitch-original-src="b2ec0564ffb1f63f===../../images/service_social_campaign.jpg">
+          </div>
+          <div class="lg:col-span-6 flex flex-col gap-6">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary">Our Advertising Solutions</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Tailored Packages for Every Campaign Stage
+            </h2>
+            <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant text-pretty">
+              Whether launching a new product, scaling a creator channel, or strengthening corporate brand visibility, our structured packages adapt to your exact platform mix and budget.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a href="../packages/AdvertisingPackages.html" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary px-6 py-3 rounded-sm text-label-lg uppercase tracking-wider hover:bg-light-primary-container transition-colors">
+                View Advertising Packages
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI Video Production Showcase -->
+      <section class="bg-deep-black text-pure-white py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-5 flex flex-col gap-6">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-metallic-gold">AI Video Production</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-pure-white text-balance">
+              Cinematic AI Commercials &amp; Brand Storytelling
+            </h2>
+            <p data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface-variant text-pretty">
+              From sleek product advertising videos to high-impact social media promotional reels, our AI video studio crafts studio-grade visual narratives built to command attention.
+            </p>
+            <div class="pt-2">
+              <a href="../ai-video/AIVideoProduction.html" class="inline-flex items-center justify-center gap-2 bg-metallic-gold text-deep-black px-6 py-3 rounded-sm text-label-lg uppercase tracking-wider hover:bg-champagne-gold transition-colors">
+                <span>Explore AI Video Studio</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7">
+            <div class="relative rounded border border-dark-outline-variant overflow-hidden bg-dark-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBJzGlft-RdTvOh5bIRMH4Hh0GubWT7dg23MKpyQBJvCudc1DY8O3tRs13zi3StFUEO1xRO-lOfQuw1hmg3ax-nYV7m0aZvCPa-NYO-e3uubsPU0K17EfguuwdSpkhv296u8Lw9bv89Fr6M9AzsBKa6MSQHGdSmYMT3-EcttQ_nFWJ2Db_D9uVACRVecQWOfUDXXByTrvqvj7G8EgV-yxPb_r_MIK0qieazS7wavhPQyPAxSil1e3MPjMmOXpjdQ" alt="AI commercial video production showcase placeholder" class="w-full aspect-video object-cover" data-stitch-original-src="7a70267b19ecc95b===../../images/ai_video_cinema_reel.jpg">
+              <div class="absolute inset-0 bg-deep-black/40 flex items-center justify-center">
+                <a href="../ai-video/AIVideoProduction.html" aria-label="Preview AI Video Production" class="w-16 h-16 rounded-full bg-metallic-gold/90 text-deep-black flex items-center justify-center hover:bg-champagne-gold transition-colors">
+                  <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">play_arrow</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Digital Marketplace Preview -->
+      <section class="bg-light-surface-low py-16 lg:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 order-2 lg:order-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCCTK7jwfrWj8D7VlrmWMETaGCgFIgfqUkQbDIdDI_KJw5i4rwxGkEhH-kfHdNHUf4Afea9rV6caFjsAThjQqWZmWdmZDNpzrvxzOQK8mEFaH5Ca4mxBLnPsH7kDx6I4kUPr2hBbHqhcmmzZ7w3i4be8yoDWePrBocnCTMms2aCcrYLZv-8PjlFW6Qz8J_Uv4kJR1CqnK4DKZd1UYydZE_nvh788zqK2rkT50ZvBvIoyRUEzFOHw1UH-43UJYEh9hm4O2gb" alt="RAYMOND ADS Digital Marketplace" class="w-full aspect-[4/3] object-cover rounded border border-light-outline-variant" data-stitch-original-src="8ceb26f1cac7d65a===../../images/marketplace_digital_assets.jpg">
+          </div>
+          <div class="lg:col-span-6 order-1 lg:order-2 flex flex-col gap-6">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary">Digital Marketplace</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Curated Digital Accounts &amp; Media Assets
+            </h2>
+            <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant text-pretty">
+              Browse verified digital assets, channels, and promotional resources in our structured marketplace. Every listing is managed directly by our team with transparent enquiry-to-purchase support.
+            </p>
+            <div class="pt-2">
+              <a href="../marketplace/DigitalMarketplace.html" class="inline-flex items-center justify-center border border-light-primary text-light-primary px-6 py-3 rounded-sm text-label-lg uppercase tracking-wider hover:bg-light-surface transition-colors">
+                Browse Marketplace
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Choose Us -->
+      <section class="bg-light-surface py-16 lg:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="max-w-2xl mb-12">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mb-3">Why Choose Us</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Built on Strategy, Creative Craft &amp; Reach
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">ads_click</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Strategic Advertising</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Structured campaign planning aligned with your commercial objectives.</p>
+            </div>
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">hub</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Multiple Promotional Platforms</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Coordinated reach across WhatsApp, Telegram, TikTok, Instagram, Facebook, YouTube, and X.</p>
+            </div>
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">movie_creation</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Creative Production</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">AI-powered commercial video and brand storytelling tailored for modern feeds.</p>
+            </div>
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">verified_user</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Professional Service</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Dedicated account communication from initial brief to campaign delivery.</p>
+            </div>
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">groups</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Audience-Focused Campaigns</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Placements designed to connect your message with relevant, active communities.</p>
+            </div>
+            <div class="p-6 border border-light-outline-variant rounded bg-light-surface-low flex flex-col gap-3">
+              <span class="material-symbols-outlined text-headline-md text-light-secondary" aria-hidden="true">visibility</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-light-on-surface">Business Visibility</h3>
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">Consistent brand presence across the digital channels where your customers spend time.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Testimonials (Editable Placeholders Only) -->
+      <section class="bg-light-surface-low py-16 lg:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+          <div class="max-w-2xl mb-12">
+            <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mb-3">Client Feedback</p>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+              Customer Testimonials
+            </h2>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6">
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant italic text-pretty">
+                “[Editable Client Testimonial Placeholder — Insert verified client feedback on campaign communication and service delivery.]”
+              </p>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <p data-design-text-token="title-md" class="text-title-md text-light-on-surface">[Editable Client Name]</p>
+                <p data-design-text-token="label-md" class="text-label-md text-light-on-surface-variant">[Editable Brand / Role]</p>
+              </div>
+            </article>
+            <article class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6">
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant italic text-pretty">
+                “[Editable Client Testimonial Placeholder — Insert verified client feedback on AI video production or social media promotion.]”
+              </p>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <p data-design-text-token="title-md" class="text-title-md text-light-on-surface">[Editable Client Name]</p>
+                <p data-design-text-token="label-md" class="text-label-md text-light-on-surface-variant">[Editable Brand / Role]</p>
+              </div>
+            </article>
+            <article class="bg-light-surface border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-6">
+              <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant italic text-pretty">
+                “[Editable Client Testimonial Placeholder — Insert verified client feedback on marketplace enquiries or multi-platform reach.]”
+              </p>
+              <div class="pt-4 border-t border-light-outline-variant">
+                <p data-design-text-token="title-md" class="text-title-md text-light-on-surface">[Editable Client Name]</p>
+                <p data-design-text-token="label-md" class="text-label-md text-light-on-surface-variant">[Editable Brand / Role]</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Preview -->
+      <section class="bg-light-surface py-16 lg:py-24">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+            <div>
+              <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-light-secondary mb-3">Questions</p>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Frequently Asked Questions
+              </h2>
+            </div>
+            <a href="../faq/FAQ.html" class="inline-flex items-center gap-2 text-label-lg uppercase tracking-wider text-light-primary hover:text-light-secondary">
+              <span>View All FAQs</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="border-t border-light-outline-variant divide-y divide-light-outline-variant">
+            <details class="group py-4" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none py-2 text-light-on-surface hover:text-light-secondary">
+                <span data-design-text-token="title-md" class="font-body text-title-md">How do I start an advertising campaign with RAYMOND ADS?</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pb-2 pr-8">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">[Editable Answer] Reach out via our Contact page or WhatsApp with your selected service or package, and our team will guide you through campaign setup.</p>
+              </div>
+            </details>
+            <details class="group py-4">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none py-2 text-light-on-surface hover:text-light-secondary">
+                <span data-design-text-token="title-md" class="font-body text-title-md">Can I request a custom quote for AI video production?</span>
+                <span class="material-symbols-outlined text-title-lg text-light-secondary transition-transform duration-state-change group-open:rotate-45" aria-hidden="true">add</span>
+              </summary>
+              <div class="pt-3 pb-2 pr-8">
+                <p data-design-text-token="body-md" class="text-body-md text-light-on-surface-variant">[Editable Answer] Yes. Every AI commercial and promotional video is quoted based on creative scope, duration, and delivery format.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Strong Contact CTA -->
+      <section class="bg-deep-black text-pure-white py-16 lg:py-24 border-t border-dark-outline-variant">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center gap-6">
+          <p data-design-text-token="label-md" class="text-label-md uppercase tracking-widest text-metallic-gold">Ready to Launch</p>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-pure-white text-balance">
+            Put Your Brand in Front of the Right Audience
+          </h2>
+          <p data-design-text-token="body-lg" class="text-body-lg text-dark-on-surface-variant max-w-prose">
+            Speak directly with RAYMOND ADS to plan your next digital campaign, AI video production, or marketplace enquiry.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+            <a href="../contact/ContactUs.html" class="bg-metallic-gold text-deep-black px-7 py-3.5 rounded-sm text-label-lg uppercase tracking-wider hover:bg-champagne-gold transition-colors">Get Started</a>
+            <a href="https://wa.me/2347061896345" target="_blank" rel="noopener noreferrer" class="border border-dark-outline text-pure-white px-7 py-3.5 rounded-sm text-label-lg uppercase tracking-wider hover:border-metallic-gold hover:text-champagne-gold transition-colors">Message on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Shell -->
+    <footer class="bg-deep-black text-pure-white border-t border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div class="flex flex-col gap-4">
+          <span class="font-headline text-title-lg text-pure-white tracking-wider">RAYMOND ADS</span>
+          <p class="text-label-md uppercase tracking-widest text-metallic-gold">THE BIGGEST ADVERTISING AGENCY PLUG.</p>
+          <p class="text-body-md text-dark-on-surface-variant">Ibadan, Oyo State, Nigeria.</p>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="text-label-md uppercase tracking-widest text-champagne-gold">Agency</span>
+          <a href="../home/Homepage.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">Home</a>
+          <a href="../about/AboutUs.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">About Us</a>
+          <a href="../services/OurServices.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">Our Services</a>
+          <a href="../packages/AdvertisingPackages.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">Advertising Packages</a>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="text-label-md uppercase tracking-widest text-champagne-gold">Solutions</span>
+          <a href="../ai-video/AIVideoProduction.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">AI Video Production</a>
+          <a href="../marketplace/DigitalMarketplace.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">Digital Marketplace</a>
+          <a href="../faq/FAQ.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">FAQ</a>
+          <a href="../admin-login/AdminLogin.html" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">Admin Portal</a>
+        </div>
+        <div class="flex flex-col gap-3">
+          <span class="text-label-md uppercase tracking-widest text-champagne-gold">Contact</span>
+          <a href="tel:+2347061896345" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">+234 706 189 6345</a>
+          <a href="mailto:raymondads7@gmail.com" class="text-body-md text-dark-on-surface-variant hover:text-pure-white">raymondads7@gmail.com</a>
+          <a href="https://wa.me/2347061896345" target="_blank" rel="noopener noreferrer" class="text-body-md text-metallic-gold hover:text-champagne-gold">WhatsApp Direct</a>
+          <p class="text-body-md text-dark-on-surface-variant">IG / FB: Raymond ads · TG: Raymondads</p>
+        </div>
+      </div>
+      <div class="border-t border-dark-outline-variant py-6 px-6 lg:px-8 max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <p class="text-label-md text-dark-on-surface-variant">© 2026 RAYMOND ADS. All rights reserved.</p>
+        <p class="text-label-md text-dark-on-surface-variant">https://raymondads.com</p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
